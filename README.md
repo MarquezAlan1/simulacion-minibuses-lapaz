@@ -20,3 +20,6 @@ Modelo Basado en Agentes (ABM) desarrollado en **NetLogo 7.0.4** bajo el **Proto
 2. **Análisis estadístico en Python:**
    ```bash
    python3 analisis_proyecto.py
+
+## Video defensa 
+- https://drive.google.com/file/d/1RyE1ihYWqesJeW3-Aw7juyWsgse4iisG/view?usp=drive_link
